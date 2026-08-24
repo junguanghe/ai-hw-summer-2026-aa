@@ -1,0 +1,21 @@
+{
+  "epsilon": 0.1,
+  "steps": 10,
+  "attacks": {
+    "fgsm": {
+      "clean_accuracy_percent": 99.22,
+      "attack_success_rate_percent": 16.08,
+      "initially_correct_images": 9922
+    },
+    "ifgsm_pgd": {
+      "clean_accuracy_percent": 99.22,
+      "attack_success_rate_percent": 57.6,
+      "initially_correct_images": 9922
+    },
+    "momentum_ifgsm": {
+      "clean_accuracy_percent": 99.22,
+      "attack_success_rate_percent": 57.32,
+      "initially_correct_images": 9922
+    }
+  }
+}
